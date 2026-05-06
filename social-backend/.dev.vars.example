@@ -1,0 +1,9 @@
+TELEGRAM_BOT_TOKEN="ENTER_YOUR_TELEGRAM_BOT_TOKEN"
+TELEGRAM_CHAT_ID="ENTER_YOUR_TELEGRAM_CHAT_ID"
+
+[[queues.producers]]
+binding = "POST_QUEUE"
+queue = "post-queue"
+
+[[queues.consumers]]
+queue = "post-queue"
